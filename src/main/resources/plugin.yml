@@ -1,0 +1,9 @@
+name: Toggles
+version: '${project.version}'
+main: dev.floffah.plugin.toggles.Toggles
+api-version: '1.20'
+depend:
+  - LuckPerms
+commands:
+  toggle:
+    description: Toggles certain player states
